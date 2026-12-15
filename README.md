@@ -3,9 +3,9 @@
 [![Linkedin Badge](https://img.shields.io/badge/-Savain%20Blaneus-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/savain-blaneus-656324213/)](https://www.linkedin.com/in/savain-blaneus-656324213/)
 [![Gmail Badge](https://img.shields.io/badge/-savain.blaneus20@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:savain.blaneus20@gmail.com)](mailto:savain.blaneus20@gmail.com)
 
-## Mon Portfolio - [Portfiolio](notion.so/Hello-This-is-Savain-84aee13ab3214f319cec0b948aad0859)
+## Mon Portfolio 
 Feel free to check out my portfolio to learn more about me and explore some of my other projects. Not all of them are on GitHub!
-My projects - [portfolio](notion.so/Hello-This-is-Savain-84aee13ab3214f319cec0b948aad0859)
+[portfolio](notion.so/Hello-This-is-Savain-84aee13ab3214f319cec0b948aad0859)
 
 [LifeFlow – To Do List RPG](lifeflow.dev)
 
